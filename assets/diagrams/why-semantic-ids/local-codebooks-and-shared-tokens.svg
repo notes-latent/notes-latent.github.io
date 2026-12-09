@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="610" viewBox="0 0 980 610" role="img" aria-labelledby="title desc">
+<title id="title">Local codebooks and shared tokens</title>
+<desc id="desc">Parents A and B each keep their own local centroids. Aligned labels let different parent-specific centroids share local tokens without merging their centroid vectors.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#656d68"/></marker></defs>
+<rect width="100%" height="100%" fill="#faf9f6"/>
+<g fill="none" stroke="#656d68" stroke-width="2" marker-end="url(#arrow)">
+<polyline data-from="S" data-to="A" points="490,90 245,146"/>
+<polyline data-from="S" data-to="B" points="490,90 735,146"/>
+<polyline data-from="A" data-to="A0" points="245,220 130,286"/>
+<polyline data-from="A" data-to="A1" points="245,220 365,286"/>
+<polyline data-from="B" data-to="B0" points="735,220 615,286"/>
+<polyline data-from="B" data-to="B1" points="735,220 850,286"/>
+<polyline data-from="A0" data-to="T0" points="130,360 285,496" stroke-dasharray="7 6"/>
+<polyline data-from="B1" data-to="T0" points="850,360 850,405 285,475 285,496" stroke-dasharray="7 6"/>
+<polyline data-from="A1" data-to="T1" points="365,360 695,496" stroke-dasharray="7 6"/>
+<polyline data-from="B0" data-to="T1" points="615,360 615,410 695,496" stroke-dasharray="7 6"/>
+</g>
+<rect x="137" y="411" width="141" height="28" rx="5" fill="#faf9f6"/>
+<text x="207.5" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#656d68">Aligned label</text>
+<rect x="497" y="411" width="141" height="28" rx="5" fill="#faf9f6"/>
+<text x="567.5" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#656d68">Aligned label</text>
+<rect x="459.5" y="411" width="141" height="28" rx="5" fill="#faf9f6"/>
+<text x="530" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#656d68">Aligned label</text>
+<rect x="584.5" y="411" width="141" height="28" rx="5" fill="#faf9f6"/>
+<text x="655" y="431" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#656d68">Aligned label</text>
+<g id="node-S"><rect x="270" y="20" width="440" height="70" rx="9" fill="#efeee8" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="490" y="61">Continuous query embedding space</tspan>
+</text></g>
+<g id="node-A"><rect x="125" y="150" width="240" height="70" rx="9" fill="#efeee8" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="245" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="245" y="191">Parent A</tspan>
+</text></g>
+<g id="node-B"><rect x="615" y="150" width="240" height="70" rx="9" fill="#efeee8" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="735" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="735" y="191">Parent B</tspan>
+</text></g>
+<g id="node-A0"><rect x="25" y="290" width="210" height="70" rx="9" fill="#efeee8" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="130" y="331">Local centroid A0</tspan>
+</text></g>
+<g id="node-A1"><rect x="260" y="290" width="210" height="70" rx="9" fill="#efeee8" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="365" y="331">Local centroid A1</tspan>
+</text></g>
+<g id="node-B0"><rect x="510" y="290" width="210" height="70" rx="9" fill="#efeee8" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="615" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="615" y="331">Local centroid B0</tspan>
+</text></g>
+<g id="node-B1"><rect x="745" y="290" width="210" height="70" rx="9" fill="#efeee8" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="850" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="850" y="331">Local centroid B1</tspan>
+</text></g>
+<g id="node-T0"><rect x="145" y="500" width="280" height="70" rx="9" fill="#e6eee7" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="285" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="285" y="541">Shared local token 0</tspan>
+</text></g>
+<g id="node-T1"><rect x="555" y="500" width="280" height="70" rx="9" fill="#e6eee7" stroke="#8b9c90" stroke-width="1.5"/>
+<text x="695" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#252b29">
+<tspan x="695" y="541">Shared local token 1</tspan>
+</text></g>
+</svg>
